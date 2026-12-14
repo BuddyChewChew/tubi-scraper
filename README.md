@@ -1,3 +1,6 @@
+As of Sep 2026 Tubi no longer works. You need a username and password now. The scrip still generates a EPG but channel streams will end up not working. If anyone knows of a fix let me know. I have been unable to find a working fix.
+
+
 > [!WARNING]
 > DISCLAIMER: The scripts and links provided on this GitHub page are for informational and educational purposes only. I do not claim responsibility for any issues, damages, or losses that may arise from the use of these scripts or links. Users are advised to use them at their own risk and discretion. Always review and test any code or links before implementing them in your projects.
 
